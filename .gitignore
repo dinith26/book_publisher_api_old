@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# Bundler
+/vendor/bundle
+
+# Database
+/db/*.sqlite3
+/db/*.sqlite3-journal
+
+# Logs
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# OS files
+.DS_Store
+
+# Credentials
+/config/master.key
